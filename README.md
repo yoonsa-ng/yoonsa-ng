@@ -6,4 +6,9 @@ Product Manager for Samsung Electronics by day — vibe coder and 3D printing en
 
 **OneCable** — A two-dollar coax splitter used to feed every TV in the house off one cable line, and nobody thought twice about it. My IPTV subscription allows exactly one connection. So I built the coax splitter: a relay in Rust that holds the single connection and feeds every TV and phone in the house from it. It runs my living room now.
 
+## Built
 **opencode-bridge** — I delegate most of my life to one AI. The coding went to a second one. That made me the cable between them, copying prompts one way and pasting results back the other. A human USB cable. So I built the bridge and fired myself from that job. The two AIs talk directly now.
+
+**orbi-sxr80-ssh** — My router is mine, but the stock firmware didn't get the memo: no SSH, no shell, no way in. So I found a door Netgear shipped themselves — not a bug, a feature — and put my own lock on it. Persistent key-only SSH on stock firmware, no reflash, fully reversible. The router still thinks everything is normal.
+
+**deal-hunter** — The best deals on the internet are mistakes — a $2,280 laptop listed at $86 — and they're fixed within the hour. I kept reading about them the next day, in past tense. So I built a poller that watches the deal feeds every few minutes and queues anything that smells like a genuine glitch for a human to verify. It never buys anything. It just makes sure I hear about it while the price is still wrong.
